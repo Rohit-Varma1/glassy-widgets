@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Glassy Widgets</string>
+    <string name="settings_label">Widget settings</string>
+    <string name="month_widget_label">Glassy month</string>
+    <string name="month_widget_description">The month at a glance, with weeks left and days that have events</string>
+    <string name="agenda_widget_label">Glassy work agenda</string>
+    <string name="agenda_widget_description">Your Outlook meetings for the coming days, with Teams join buttons</string>
+    <string name="tasks_widget_label">Glassy personal agenda</string>
+    <string name="tasks_widget_description">Google Tasks and your personal calendars day by day, as coloured chips; tick tasks off right here</string>
+    <string name="lights_widget_label">Glassy lights</string>
+    <string name="lights_widget_description">Your Govee lights room by room: Regular, Red, Yellow or Off with one tap</string>
+    <string name="previous_month">Previous month</string>
+    <string name="next_month">Next month</string>
+    <string name="new_event">New event</string>
+    <string name="week_short">Wk</string>
+    <string name="join">Join</string>
+</resources>

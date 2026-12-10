@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- One tap area. The full-size frame lets it sit anywhere; only the inner view takes taps. -->
+<FrameLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent">
+
+    <!-- A FrameLayout because widgets may not contain a plain View. -->
+    <FrameLayout
+        android:id="@+id/hit"
+        android:layout_width="10dp"
+        android:layout_height="10dp"
+        android:background="@drawable/light_hit_bg" />
+</FrameLayout>

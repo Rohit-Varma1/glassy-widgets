@@ -1,0 +1,309 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Generated grid: six week rows of seven days, each with an optional week number. -->
+<FrameLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:id="@android:id/background"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent">
+
+    <ImageView
+        android:id="@+id/glass"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:importantForAccessibility="no"
+        android:scaleType="fitXY" />
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:orientation="vertical"
+        android:paddingHorizontal="10dp"
+        android:paddingTop="12dp"
+        android:paddingBottom="10dp">
+
+        <LinearLayout
+            android:id="@+id/header"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:gravity="center_vertical"
+            android:orientation="horizontal">
+
+            <LinearLayout
+                android:id="@+id/title_area"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:orientation="vertical"
+                android:paddingHorizontal="8dp"
+                android:paddingVertical="2dp">
+
+                <TextView
+                    android:id="@+id/title"
+                    style="@style/WidgetTitle" />
+
+                <TextView
+                    android:id="@+id/subtitle"
+                    style="@style/WidgetSubtitle" />
+            </LinearLayout>
+
+            <ImageView
+                android:id="@+id/prev"
+                style="@style/WidgetIconButton"
+                android:contentDescription="@string/previous_month"
+                android:src="@drawable/ic_chevron_left" />
+
+            <ImageView
+                android:id="@+id/next"
+                style="@style/WidgetIconButton"
+                android:contentDescription="@string/next_month"
+                android:src="@drawable/ic_chevron_right" />
+        </LinearLayout>
+
+        <ImageView
+            android:id="@+id/weeks_bar"
+            android:layout_width="match_parent"
+            android:layout_height="5dp"
+            android:layout_marginHorizontal="8dp"
+            android:layout_marginTop="8dp"
+            android:importantForAccessibility="no"
+            android:scaleType="fitXY" />
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="8dp"
+            android:orientation="horizontal">
+
+            <TextView
+                android:id="@+id/wn_head"
+                style="@style/MonthWeekNumber"
+                android:text="@string/week_short" />
+
+            <TextView
+                android:id="@+id/h0"
+                style="@style/MonthWeekday" />
+            <TextView
+                android:id="@+id/h1"
+                style="@style/MonthWeekday" />
+            <TextView
+                android:id="@+id/h2"
+                style="@style/MonthWeekday" />
+            <TextView
+                android:id="@+id/h3"
+                style="@style/MonthWeekday" />
+            <TextView
+                android:id="@+id/h4"
+                style="@style/MonthWeekday" />
+            <TextView
+                android:id="@+id/h5"
+                style="@style/MonthWeekday" />
+            <TextView
+                android:id="@+id/h6"
+                style="@style/MonthWeekday" />
+        </LinearLayout>
+
+        <LinearLayout
+            android:id="@+id/row0"
+            android:layout_width="match_parent"
+            android:layout_height="0dp"
+            android:layout_weight="1"
+            android:gravity="center_vertical"
+            android:orientation="horizontal">
+
+            <TextView
+                android:id="@+id/wn0"
+                style="@style/MonthWeekNumber" />
+
+            <TextView
+                android:id="@+id/c00"
+                style="@style/MonthCell" />
+            <TextView
+                android:id="@+id/c01"
+                style="@style/MonthCell" />
+            <TextView
+                android:id="@+id/c02"
+                style="@style/MonthCell" />
+            <TextView
+                android:id="@+id/c03"
+                style="@style/MonthCell" />
+            <TextView
+                android:id="@+id/c04"
+                style="@style/MonthCell" />
+            <TextView
+                android:id="@+id/c05"
+                style="@style/MonthCell" />
+            <TextView
+                android:id="@+id/c06"
+                style="@style/MonthCell" />
+        </LinearLayout>
+        <LinearLayout
+            android:id="@+id/row1"
+            android:layout_width="match_parent"
+            android:layout_height="0dp"
+            android:layout_weight="1"
+            android:gravity="center_vertical"
+            android:orientation="horizontal">
+
+            <TextView
+                android:id="@+id/wn1"
+                style="@style/MonthWeekNumber" />
+
+            <TextView
+                android:id="@+id/c10"
+                style="@style/MonthCell" />
+            <TextView
+                android:id="@+id/c11"
+                style="@style/MonthCell" />
+            <TextView
+                android:id="@+id/c12"
+                style="@style/MonthCell" />
+            <TextView
+                android:id="@+id/c13"
+                style="@style/MonthCell" />
+            <TextView
+                android:id="@+id/c14"
+                style="@style/MonthCell" />
+            <TextView
+                android:id="@+id/c15"
+                style="@style/MonthCell" />
+            <TextView
+                android:id="@+id/c16"
+                style="@style/MonthCell" />
+        </LinearLayout>
+        <LinearLayout
+            android:id="@+id/row2"
+            android:layout_width="match_parent"
+            android:layout_height="0dp"
+            android:layout_weight="1"
+            android:gravity="center_vertical"
+            android:orientation="horizontal">
+
+            <TextView
+                android:id="@+id/wn2"
+                style="@style/MonthWeekNumber" />
+
+            <TextView
+                android:id="@+id/c20"
+                style="@style/MonthCell" />
+            <TextView
+                android:id="@+id/c21"
+                style="@style/MonthCell" />
+            <TextView
+                android:id="@+id/c22"
+                style="@style/MonthCell" />
+            <TextView
+                android:id="@+id/c23"
+                style="@style/MonthCell" />
+            <TextView
+                android:id="@+id/c24"
+                style="@style/MonthCell" />
+            <TextView
+                android:id="@+id/c25"
+                style="@style/MonthCell" />
+            <TextView
+                android:id="@+id/c26"
+                style="@style/MonthCell" />
+        </LinearLayout>
+        <LinearLayout
+            android:id="@+id/row3"
+            android:layout_width="match_parent"
+            android:layout_height="0dp"
+            android:layout_weight="1"
+            android:gravity="center_vertical"
+            android:orientation="horizontal">
+
+            <TextView
+                android:id="@+id/wn3"
+                style="@style/MonthWeekNumber" />
+
+            <TextView
+                android:id="@+id/c30"
+                style="@style/MonthCell" />
+            <TextView
+                android:id="@+id/c31"
+                style="@style/MonthCell" />
+            <TextView
+                android:id="@+id/c32"
+                style="@style/MonthCell" />
+            <TextView
+                android:id="@+id/c33"
+                style="@style/MonthCell" />
+            <TextView
+                android:id="@+id/c34"
+                style="@style/MonthCell" />
+            <TextView
+                android:id="@+id/c35"
+                style="@style/MonthCell" />
+            <TextView
+                android:id="@+id/c36"
+                style="@style/MonthCell" />
+        </LinearLayout>
+        <LinearLayout
+            android:id="@+id/row4"
+            android:layout_width="match_parent"
+            android:layout_height="0dp"
+            android:layout_weight="1"
+            android:gravity="center_vertical"
+            android:orientation="horizontal">
+
+            <TextView
+                android:id="@+id/wn4"
+                style="@style/MonthWeekNumber" />
+
+            <TextView
+                android:id="@+id/c40"
+                style="@style/MonthCell" />
+            <TextView
+                android:id="@+id/c41"
+                style="@style/MonthCell" />
+            <TextView
+                android:id="@+id/c42"
+                style="@style/MonthCell" />
+            <TextView
+                android:id="@+id/c43"
+                style="@style/MonthCell" />
+            <TextView
+                android:id="@+id/c44"
+                style="@style/MonthCell" />
+            <TextView
+                android:id="@+id/c45"
+                style="@style/MonthCell" />
+            <TextView
+                android:id="@+id/c46"
+                style="@style/MonthCell" />
+        </LinearLayout>
+        <LinearLayout
+            android:id="@+id/row5"
+            android:layout_width="match_parent"
+            android:layout_height="0dp"
+            android:layout_weight="1"
+            android:gravity="center_vertical"
+            android:orientation="horizontal">
+
+            <TextView
+                android:id="@+id/wn5"
+                style="@style/MonthWeekNumber" />
+
+            <TextView
+                android:id="@+id/c50"
+                style="@style/MonthCell" />
+            <TextView
+                android:id="@+id/c51"
+                style="@style/MonthCell" />
+            <TextView
+                android:id="@+id/c52"
+                style="@style/MonthCell" />
+            <TextView
+                android:id="@+id/c53"
+                style="@style/MonthCell" />
+            <TextView
+                android:id="@+id/c54"
+                style="@style/MonthCell" />
+            <TextView
+                android:id="@+id/c55"
+                style="@style/MonthCell" />
+            <TextView
+                android:id="@+id/c56"
+                style="@style/MonthCell" />
+        </LinearLayout>
+    </LinearLayout>
+</FrameLayout>
